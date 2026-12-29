@@ -1,4 +1,4 @@
-- term: - term: "AOT"
+- term: "AOT"
   short_description: |-
     Ahead-of-Time (AOT) compilation produces optimized native binaries at build time.
   long_description: |-
@@ -49,6 +49,7 @@
   labels:
     - "pub"
     - "packages"
+
 - term: "Argument"
   short_description: |-
     A value passed to a function or method when it's called.
@@ -58,6 +59,14 @@
     `2` and `3` are arguments. Arguments are sometimes called actual
     parameters, in contrast to the formal parameters declared by the
     function.
+  related_links:
+    - text: "Functions"
+      link: "/language/functions"
+      type: "doc"
+  labels:
+    - "language"
+    - "syntax"
+
 - term: "Assist"
   short_description: |-
     An automated, local code edit targeted at making common improvements to code.
@@ -76,6 +85,7 @@
     - "analyzer"
   alternate:
     - "Quick assist"
+
 - term: "Asynchronous"
   short_description: |-
     Programming paradigm in Dart where operations like
@@ -119,6 +129,8 @@
   alternate:
     - "Async"
     - "Non-blocking"
+
+
 - term: "Bottom type"
   short_description: |-
     A type that has no values and is a subtype of all other types.
@@ -165,6 +177,7 @@
     - "language"
   alternate:
     - "Never"
+
 - term: "Callback"
   short_description: |-
     A function passed as an argument to another function to be called later.
@@ -208,6 +221,7 @@
   alternate:
     - "Function callback"
     - "Callback function"
+
 - term: "Closurization"
   short_description: |-
     The process of turning a method or function into a closure.
@@ -259,6 +273,7 @@
     - "functions"
   alternate:
     - "Tear-offs"
+
 - term: "Combinator"
   short_description: |-
     A keyword clause that limits or modifies what's imported or exported.
@@ -310,6 +325,7 @@
   alternate:
     - "import combinator"
     - "show/hide combinator"
+
 - term: "Context type"
   short_description: |-
     The type that the surrounding code expects from an expression.
@@ -373,6 +389,7 @@
   labels:
     - "language"
     - "type system"
+
 - term: "Code asset"
   short_description: |-
     Compiled native code that is bundled with a Dart app using a build hook
@@ -414,6 +431,7 @@
   alternate:
     - "Native asset"
     - "Native code asset"
+
 - term: "Constant context"
   short_description: |-
     A region of code where the const keyword is implied and
@@ -470,6 +488,7 @@
     - "understanding diagnostics"
   alternate:
     - "Implicit const"
+
 - term: "Dart SDK constraint"
   short_description: |-
     The versions of Dart that a package supports.
@@ -490,6 +509,7 @@
   labels:
     - "pub"
     - "packages"
+
 - term: "Definite assignment"
   short_description: |-
     The determination of whether a variable has definitely been
@@ -593,6 +613,7 @@
     - "language"
     - "flow analysis"
     - "understanding diagnostics"
+
 - term: "Dependency"
   short_description: |-
     A Dart package that a package relies on.
@@ -619,6 +640,7 @@
   labels:
     - "pub"
     - "packages"
+
 - term: "Dependency graph"
   short_description: |-
     A representation of how components in a system depend on each other.
@@ -662,6 +684,7 @@
   alternate:
     - "Dependency tree"
     - "Module dependency graph"
+
 - term: "Dependency source"
   short_description: |-
     A kind of place that pub can get packages from.
@@ -682,6 +705,7 @@
   labels:
     - "pub"
     - "packages"
+
 - term: "Dot shorthand"
   short_description: |-
     A syntax shorthand that lets you omit the type name
@@ -722,6 +746,7 @@
   alternate:
     - "Static access shorthand"
     - "dot-shorthand"
+
 - term: "Entrypoint"
   short_description: |-
     A Dart library that is directly invoked by a Dart implementation.
@@ -754,6 +779,7 @@
   alternate:
     - "Entry point"
     - "Main function"
+
 - term: "Entrypoint directory"
   short_description: |-
     A directory that contains Dart entrypoints.
@@ -778,6 +804,7 @@
   labels:
     - "pub"
     - "packages"
+
 - term: "Expression"
   short_description: |-
     A piece of code that evaluates to a value.
@@ -788,6 +815,14 @@
     expected, including inside other expressions. Unlike a statement, an
     expression doesn't perform an action on its own; it's evaluated for its
     value.
+  related_links:
+    - text: "Operators"
+      link: "/language/operators"
+      type: "doc"
+  labels:
+    - "language"
+    - "syntax"
+
 - term: "Extension type"
   short_description: |-
     A compile-time wrapper that provides a zero-cost abstraction
@@ -808,6 +843,7 @@
   alternate:
     - "extension-type"
     - "zero-cost wrapper"
+
 - term: "Function"
   short_description: |-
     An umbrella term to refer to top-level functions, local functions,
@@ -824,6 +860,7 @@
     - "umbrella term"
   alternate:
     - "Procedure"
+
 - term: "Getter"
   short_description: |-
     A special method that provides read access to an object's properties.
@@ -841,6 +878,7 @@
   labels:
     - "language"
     - "methods"
+
 - term: "Heap"
   short_description: |-
     The memory where a Dart isolate keeps the objects it allocates at runtime.
@@ -869,6 +907,7 @@
     - "runtime"
   alternate:
     - "Heaps"
+
 - term: "Immediate dependency"
   short_description: |-
     A dependency that a Dart package directly uses.
@@ -894,6 +933,7 @@
     - "packages"
   alternate:
     - "Direct dependency"
+
 - term: "Immutable"
   short_description: |-
     An object whose state, including all nested values, can't be changed after it is created.
@@ -940,6 +980,7 @@
   alternate:
     - "Read-only"
     - "Unchangeable"
+
 - term: "Instantiate"
   short_description: |-
     Creating a concrete instance (object) of a class.
@@ -956,6 +997,7 @@
   labels:
     - "language"
     - "object-oriented"
+
 - term: "Interop"
   short_description: |-
     The ability for Dart code to interact with code written in other languages.
@@ -986,6 +1028,7 @@
     - "platform"
   alternate:
     - "Interoperability"
+
 - term: "Irrefutable pattern"
   short_description: |-
     A pattern that always matches.
@@ -1009,6 +1052,7 @@
     - "patterns"
   alternate:
     - "irrefutable context"
+
 - term: "Isolate"
   short_description: |-
     An independent unit of execution with its own memory and event loop.
@@ -1056,6 +1100,7 @@
     - "language"
   alternate:
     - "Isolates"
+
 - term: "Isolate group"
   short_description: |-
     A set of isolates that share the same code and can transfer memory
@@ -1092,6 +1137,7 @@
     - "optimization"
   alternate:
     - "Isolate groups"
+
 - term: "Just-in-Time compilation (JIT)"
   short_description: |-
     Just-in-Time compilation (JIT) is a compilation mode that compiles 
@@ -1111,6 +1157,7 @@
   labels: 
     - "compilation"
     - "devtools"
+
 - term: "Microtask"
   short_description: |-
     A short piece of work that runs before the event loop handles
@@ -1163,6 +1210,7 @@
     - "event-loop"
   alternate:
     - "Microtasks"
+
 - term: "Mixin application"
   short_description: |-
     A class created when a mixin is applied to a class.
@@ -1208,6 +1256,7 @@
     - "understanding diagnostics"
   alternate:
     - "with mixin"
+
 - term: "Null safety"
   short_description: |-
     A feature of Dart's type system where variables can't
@@ -1252,6 +1301,7 @@
   alternate:
     - "Sound null safety"
     - "Null safe"
+
 - term: "Late"
   id: "late"
   short_description: |-
@@ -1322,6 +1372,7 @@
     - "late keyword"
     - "deferred initialization"
     - "late final"
+
 - term: "Library"
   short_description: |-
     A single compilation unit in Dart, made up of a
@@ -1339,6 +1390,7 @@
   labels:
     - "language"
     - "libraries"
+
 - term: "Library-private"
   short_description: |-
     Accessibility restricted to the [library](#library) where it is defined.
@@ -1352,6 +1404,7 @@
   labels:
     - "language"
     - "encapsulation"
+
 - term: "Lockfile"
   short_description: |-
     A file named pubspec.lock that specifies the versions of each dependency.
@@ -1398,6 +1451,7 @@
     - "packages"
   alternate:
     - "pubspec.lock"
+
 - term: "Obviously typed"
   short_description: |-
     An expression whose type can be mechanically determined without ambiguity.
@@ -1467,6 +1521,7 @@
   alternate:
     - "Obvious expression type"
     - "Clear type"
+
 - term: "Override inference"
   short_description: |-
     How missing types in a method declaration are inferred.
@@ -1538,6 +1593,7 @@
     - "language"
     - "type inference"
     - "understanding diagnostics"
+
 - term: "Package"
   short_description: |-
     A directory with a collection of Dart libraries, resources,
@@ -1595,6 +1651,7 @@
     - "packages"
   alternate:
     - "Library package"
+
 - term: "Package uploader"
   short_description: |-
     A pub.dev user who has administrative permissions for a package.
@@ -1618,6 +1675,7 @@
     - "packages"
   alternate:
     - "Uploader"
+
 - term: "Parameter"
   short_description: |-
     A variable declared by a function to receive an argument value.
@@ -1627,6 +1685,14 @@
     argument when the function is called. Dart parameters can be required
     or optional, positional or named. In the declaration
     `void greet(String name)`, `name` is a parameter.
+  related_links:
+    - text: "Functions"
+      link: "/language/functions"
+      type: "doc"
+  labels:
+    - "language"
+    - "syntax"
+
 - term: "Part file"
   short_description: |-
     A Dart source file that contains a `part of` directive.
@@ -1645,6 +1711,7 @@
     - "libraries"
   alternate:
     - "part"
+
 - term: "Potentially constant"
   short_description: |-
     An expression that can be evaluated at compile time
@@ -1694,6 +1761,7 @@
     - "const"
   alternate:
     - "Potentially constant expression"
+
 - term: "Potentially non-nullable"
   short_description: |-
     A type that is either non-nullable explicitly or
@@ -1724,6 +1792,7 @@
     - "understanding diagnostics"
   alternate:
     - "potentially nullable"
+
 - term: "Primary constructor"
   short_description: |-
     A concise syntax to declare a main constructor directly in the header
@@ -1753,6 +1822,7 @@
     - "syntax"
   alternate:
     - "primary-constructor"
+
 - term: "Private named parameter"
   short_description: |-
     A named constructor parameter with a private name in the declaration
@@ -1795,6 +1865,7 @@
     - "constructors"
   alternate:
     - "private-named-parameters"
+
 - term: "Public library"
   short_description: |-
     A library that is located in a package's `lib` directory but
@@ -1812,6 +1883,7 @@
   labels:
     - "language"
     - "libraries"
+
 - term: "Pub content hash"
   short_description: |-
     SHA256 hashes maintained by pub.dev to validate package integrity.
@@ -1849,6 +1921,7 @@
   labels:
     - "pub"
     - "security"
+
 - term: "Pub system cache"
   short_description: |-
     A directory where pub stores downloaded remote packages.
@@ -1881,6 +1954,7 @@
     - "packages"
   alternate:
     - "Pub cache"
+
 - term: "Pub workspace"
   short_description: |-
     A collection of packages that are developed together with
@@ -1902,6 +1976,7 @@
     - "packages"
   alternate:
     - "Workspace"
+
 - term: "Quick fix"
   short_description: |-
     An automated, local code edit targeted at fixing the issue reported by a
@@ -1919,6 +1994,7 @@
   labels:
     - "tools"
     - "understanding diagnostics"
+
 - term: "Refactor"
   short_description: |-
     A code edit targeted at modifications that are either non-local or that
@@ -1934,6 +2010,7 @@
   labels:
     - "tools"
     - "analysis"
+
 - term: "Refutable pattern"
   short_description: |-
     A pattern that can be tested against a value.
@@ -1956,6 +2033,7 @@
     - "patterns"
   alternate:
     - "matching contexts"
+
 - term: "Reified generics"
   short_description: |-
     The preservation of generic type arguments at runtime,
@@ -2011,6 +2089,7 @@
   alternate:
     - "Reification"
     - "Reified"
+
 - term: "Scope"
   short_description: |-
     The region of a program where a name (such as a variable, function, or class)
@@ -2043,6 +2122,7 @@
     - "language"
   alternate:
     - "Lexical scope"
+
 - term: "Sound"
   short_description: |-
     A guarantee from the type system that an expression's runtime value
@@ -2101,6 +2181,7 @@
     - "Soundness"
     - "Sound type system"
     - "Type safety"
+
 - term: "Statement"
   short_description: |-
     A piece of code that performs an action but doesn't produce a value.
@@ -2110,6 +2191,14 @@
     execution with `if`, `for`, or `return`. Unlike an expression, a
     statement isn't evaluated for a value and can't appear where a value is
     expected. Most statements end with a semicolon.
+  related_links:
+    - text: "Branches"
+      link: "/language/branches"
+      type: "doc"
+  labels:
+    - "language"
+    - "syntax"
+
 - term: "Subclass"
   short_description: |-
     A class that inherits the implementation of another class.
@@ -2151,6 +2240,7 @@
     - "type system"
   alternate:
     - "child class"
+
 - term: "Shadowing"
   short_description: |-
     When a local declaration hides another with the same name.
@@ -2201,6 +2291,7 @@
   alternate:
     - "variable shadowing"
     - "name shadowing"
+
 - term: "Subtype"
   short_description: |-
     A type that can be used wherever a value of its supertype is expected.
@@ -2250,6 +2341,7 @@
   alternate:
     - "subtyping"
     - "subtype polymorphism"
+
 - term: "Super parameter"
   short_description: |-
     A constructor parameter that automatically passes
@@ -2276,6 +2368,7 @@
     - "syntax"
   alternate:
     - "Super-initializer parameter"
+
 - term: "Transitive dependency"
   short_description: |-
     A dependency that a package indirectly uses because
@@ -2296,6 +2389,7 @@
   labels:
     - "pub"
     - "packages"
+
 - term: "Tree shaking"
   short_description: |-
     A compiler optimization that removes unused code.
@@ -2329,6 +2423,7 @@
     - "optimization"
   alternate:
     - "Dead-code elimination"
+
 - term: "Top type"
   short_description: |-
     A type that is a supertype of every other type,
@@ -2402,6 +2497,7 @@
     - "Any type"
     - "Universal type"
     - "Universal supertype"
+
 - term: "Type alias"
   short_description: |-
     A user-defined name for an existing type.
@@ -2451,6 +2547,7 @@
   alternate:
     - "typedef"
     - "alias"
+
 - term: "Uninitialized"
   short_description: |-
     A variable that has been declared but has not yet been assigned a value.
@@ -2503,6 +2600,7 @@
   alternate:
     - "Unassigned"
     - "Not initialized"
+
 - term: "Variance and variance positions"
   id: "variance"
   short_description: |-
@@ -2604,6 +2702,7 @@
     - "covariant"
     - "contravariance"
     - "contravariant"
+
 - term: "WebAssembly (Wasm)"
   short_description: |-
     A binary instruction format that enables
@@ -2631,6 +2730,7 @@
   alternate:
     - "Wasm"
     - "dart2wasm"
+
 - term: "Wildcard"
   id: "wildcard"
   short_description: |-
@@ -2676,6 +2776,7 @@
     - "Discard symbol"
     - "Pattern wildcard"
     - "Placeholder pattern"
+
 - term: "Zone"
   id: "zone"
   short_description: |-
@@ -2738,6 +2839,7 @@
     - "dart zones"
     - "execution zone"
     - "runZoned"
+
 - term: "Verified publisher"
   short_description: |-
     A package publisher on the pub.dev site whose
@@ -2759,6 +2861,7 @@
   labels:
     - "pub"
     - "packages"
+
 - term: "Version constraint"
   short_description: |-
     A constraint associated with each dependency that
